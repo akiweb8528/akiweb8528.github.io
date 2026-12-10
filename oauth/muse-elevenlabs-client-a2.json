@@ -1,0 +1,16 @@
+{
+  "client_id": "https://akiweb8528.github.io/oauth/muse-elevenlabs-client-a2.json",
+  "client_name": "Muse Code (akiweb8528)",
+  "client_uri": "https://akiweb8528.github.io/",
+  "redirect_uris": [
+    "http://127.0.0.1:8765/oauth/callback/U8LnFp8cTc8R3gGlRm_MWw"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
